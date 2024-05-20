@@ -1,0 +1,1 @@
+PICO-Encyclopedia gathers info from all over the web in one collected place.
